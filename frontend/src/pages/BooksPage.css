@@ -1,0 +1,124 @@
+.books-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.books-head h2 {
+  margin: 0;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 18px 16px 12px;
+  border-radius: 6px;
+  background-color: #cfae83;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(90, 60, 30, 0.07) 0 2px,
+    transparent 2px 5px
+  );
+  color: #3a2a1c;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.book-open {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+
+.book-polaroid {
+  position: relative;
+  width: 78%;
+  aspect-ratio: 1 / 1.1;
+  margin-bottom: 6px;
+  padding: 6px 6px 22px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+  transform: rotate(-3deg);
+  transition: transform 0.2s;
+}
+
+.book-open:hover .book-polaroid {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.book-polaroid::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 54px;
+  height: 14px;
+  margin-left: -27px;
+  background: rgba(120, 190, 150, 0.8);
+  transform: rotate(-4deg);
+}
+
+.book-polaroid img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-nocover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #eee3d0;
+  font-size: 2.4rem;
+}
+
+.book-title {
+  color: #4d2f17;
+  font-size: 1.3rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.book-subtitle {
+  color: #6e5339;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.book-delete {
+  align-self: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #8a3a2a;
+  font-family: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+@media (max-width: 767px) {
+  .books-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}

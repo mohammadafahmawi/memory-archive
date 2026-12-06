@@ -1,0 +1,247 @@
+.bk-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.bk-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.bk-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bk-nav button {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.bk-nav button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.bk-hint {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.bk-pages {
+  display: flex;
+  justify-content: center;
+}
+
+.bk-page {
+  display: none;
+  position: relative;
+  width: min(100%, 460px);
+  aspect-ratio: 210 / 297;
+  overflow: hidden;
+  container-type: size;
+  border-radius: 4px;
+  background-color: #cfae83;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(90, 60, 30, 0.07) 0 2px,
+    transparent 2px 5px
+  );
+  color: #3a2a1c;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.bk-page.current {
+  display: block;
+}
+
+.bk-cover {
+  position: absolute;
+  inset: 0;
+  padding: 9cqw 8cqw;
+  text-align: center;
+}
+
+.bk-small {
+  color: #6e5339;
+  font-size: 4cqw;
+}
+
+.bk-cover-title {
+  margin: 14cqw 0 2cqw;
+  color: #4d2f17;
+  font-size: 11cqw;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.bk-cover-sub {
+  color: #6e5339;
+  font-size: 5cqw;
+}
+
+.bk-chapter {
+  position: absolute;
+  inset: 0;
+  padding: 10cqw 10cqw 14cqw;
+}
+
+.bk-label {
+  margin-bottom: 4cqw;
+  color: #2f6b4f;
+  font-size: 3.6cqw;
+}
+
+.bk-chapter-title {
+  margin: 0 0 7cqw;
+  color: #4d2f17;
+  font-size: 9.5cqw;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.bk-text {
+  margin: 0;
+  padding-inline-end: 3cqw;
+  border-inline-end: 0.8cqw solid #2f6b4f;
+  font-size: 3.9cqw;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.bk-number {
+  position: absolute;
+  bottom: 4cqw;
+  left: 0;
+  right: 0;
+  color: #6e5339;
+  font-size: 3.2cqw;
+  text-align: center;
+}
+
+.bk-polaroid {
+  position: absolute;
+  margin: 0;
+  padding: 2.5cqw 2.5cqw 9cqw;
+  background: #fff;
+  box-shadow: 0 1cqw 2.5cqw rgba(0, 0, 0, 0.35);
+}
+
+.bk-polaroid::before {
+  content: "";
+  position: absolute;
+  top: -2.5cqw;
+  left: 50%;
+  width: 14cqw;
+  height: 4cqw;
+  margin-left: -7cqw;
+  background: rgba(120, 190, 150, 0.8);
+  transform: rotate(-4deg);
+}
+
+.bk-polaroid img,
+.bk-nocover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.bk-nocover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee3d0;
+  font-size: 12cqw;
+}
+
+.bk-polaroid figcaption {
+  position: absolute;
+  right: 2cqw;
+  bottom: 1.5cqw;
+  left: 2cqw;
+  display: -webkit-box;
+  overflow: hidden;
+  color: #4d3a2a;
+  font-size: 2.8cqw;
+  line-height: 1.4;
+  text-align: center;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+@media (max-width: 767px) {
+  .bk-toolbar {
+    justify-content: center;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body,
+  #root,
+  .app-shell,
+  .page-content {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  .topbar,
+  .bottom-tabs,
+  .more-sheet,
+  .bk-toolbar,
+  .bk-hint {
+    display: none !important;
+  }
+
+  .bk-pages {
+    display: block;
+  }
+
+  .bk-page {
+    display: block !important;
+    width: 210mm;
+    height: 297mm;
+    aspect-ratio: auto;
+    border-radius: 0;
+    box-shadow: none;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .bk-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}

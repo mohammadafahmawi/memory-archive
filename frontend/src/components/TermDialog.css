@@ -1,0 +1,15 @@
+.pd-textarea {
+  height: auto;
+  padding: 10px 12px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.pd-box select.pd-input {
+  color-scheme: dark;
+}
+
+.pd-box select.pd-input option {
+  background: #14153a;
+  color: var(--text);
+}

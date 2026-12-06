@@ -1,0 +1,281 @@
+.court-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.court-head h2 {
+  margin: 0;
+}
+
+.court-featured {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(155, 140, 255, 0.5);
+  background: linear-gradient(
+    160deg,
+    rgba(155, 140, 255, 0.2),
+    rgba(255, 255, 255, 0.04)
+  );
+}
+
+.court-featured-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.court-title {
+  margin: 0;
+  font-size: 1.5rem;
+  overflow-wrap: anywhere;
+}
+
+.court-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.court-who {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+}
+
+.court-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: none;
+}
+
+.court-avatar-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #0b0d24;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.court-timer {
+  padding: 1px 10px;
+  border-radius: 99px;
+  border: 1px solid var(--glass-border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.court-text {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.court-text b {
+  color: var(--accent);
+}
+
+.court-scale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.court-pan {
+  flex: 1;
+  max-width: 220px;
+  padding: 12px 8px;
+  border-radius: 14px;
+  border: 1px solid;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.court-pan span {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.court-pan b {
+  display: block;
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.court-pan.guilty {
+  color: #ff8fa3;
+  border-color: #ff8fa3;
+}
+
+.court-pan.innocent {
+  color: #7fe0b0;
+  border-color: #7fe0b0;
+}
+
+.court-pan.lead {
+  transform: translateY(6px);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.court-balance {
+  font-size: 2.2rem;
+}
+
+.court-vote {
+  display: flex;
+  gap: 10px;
+}
+
+.court-vote button {
+  flex: 1;
+  height: 46px;
+  border-radius: 12px;
+  border: 1px solid;
+  background: none;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.court-vote button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.court-vote .guilty {
+  color: #ff8fa3;
+  border-color: #ff8fa3;
+}
+
+.court-vote .innocent {
+  color: #7fe0b0;
+  border-color: #7fe0b0;
+}
+
+.court-vote .guilty.on {
+  background: #ff8fa3;
+  color: #0b0d24;
+}
+
+.court-vote .innocent.on {
+  background: #7fe0b0;
+  color: #0b0d24;
+}
+
+.court-actions {
+  padding-top: 8px;
+  border-top: 1px dashed var(--glass-border);
+}
+
+.court-actions button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #ff9aa8;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.court-stamp {
+  flex: none;
+  padding: 1px 12px;
+  border: 2px solid #ff8fa3;
+  border-radius: 8px;
+  color: #ff8fa3;
+  font-weight: 700;
+  transform: rotate(-4deg);
+}
+
+.court-stamp.innocent {
+  border-color: #7fe0b0;
+  color: #7fe0b0;
+}
+
+.court-stamp.tie {
+  border-color: var(--muted);
+  color: var(--muted);
+}
+
+.court-section {
+  margin: 22px 0 8px;
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.court-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.court-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text);
+  font-family: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.court-item:hover,
+.court-item.selected {
+  border-color: rgba(155, 140, 255, 0.6);
+}
+
+.court-item-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.court-item-title {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.court-item-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 767px) {
+  .court-featured {
+    padding: 14px;
+  }
+
+  .court-title {
+    font-size: 1.25rem;
+  }
+
+  .court-list {
+    grid-template-columns: 1fr;
+  }
+}

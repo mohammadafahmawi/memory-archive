@@ -1,0 +1,56 @@
+.bk-memories {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.bk-memory {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+  font-family: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.bk-memory.on {
+  border-color: var(--accent);
+  background: rgba(155, 140, 255, 0.16);
+}
+
+.bk-check {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+.bk-memory.on .bk-check {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #0b0d24;
+}
+
+.bk-memory-title {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bk-memory-count {
+  flex: none;
+  color: var(--muted);
+  font-size: 0.8rem;
+}

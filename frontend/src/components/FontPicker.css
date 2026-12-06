@@ -1,0 +1,54 @@
+.font-picker {
+  position: relative;
+}
+
+.font-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  inset-inline-end: 0;
+  z-index: 30;
+  min-width: 220px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  border-radius: 14px;
+  border: 1px solid var(--glass-border);
+  background: rgba(10, 12, 32, 0.98);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.font-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--text);
+  text-align: start;
+  cursor: pointer;
+}
+
+.font-option:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.font-option.active {
+  background: rgba(155, 140, 255, 0.25);
+  outline: 1px solid var(--accent);
+}
+
+.font-sample {
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+
+.font-name {
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  color: var(--muted);
+  direction: ltr;
+}

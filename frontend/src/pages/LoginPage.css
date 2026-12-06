@@ -1,0 +1,103 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 154, 98, 0.4), transparent 38%),
+    radial-gradient(circle at 85% 15%, rgba(155, 140, 255, 0.5), transparent 40%),
+    radial-gradient(circle at 70% 80%, rgba(255, 122, 176, 0.38), transparent 42%),
+    radial-gradient(circle at 20% 85%, rgba(127, 182, 230, 0.35), transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(123, 75, 176, 0.3), transparent 45%);
+}
+
+.login-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px 28px;
+  border-radius: 20px;
+  background: rgba(10, 12, 32, 0.78);
+  border: 1px solid var(--glass-border);
+}
+
+.login-card h1 {
+  margin: 0 0 4px;
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.login-subtitle {
+  margin: 0 0 22px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.login-field {
+  display: block;
+  width: 100%;
+  height: 46px;
+  margin-bottom: 12px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.login-field:focus {
+  outline: 2px solid var(--accent);
+  border-color: transparent;
+}
+
+.login-submit {
+  width: 100%;
+  height: 48px;
+  margin-top: 6px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #0b0d24;
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.login-switch {
+  margin-top: 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.login-switch button {
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.login-error {
+  margin: 0 0 12px;
+  color: #ff9aa8;
+  text-align: center;
+}

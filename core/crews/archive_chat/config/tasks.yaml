@@ -1,0 +1,15 @@
+answer_task:
+  description: >
+    Question: {question}
+
+    Archive entries (each has an id, date, caption, tags and description):
+    {context}
+
+    Answer the question using only these entries.
+    If they do not contain the answer, say so plainly and do not guess.
+    Reply in the same language as the question, in a warm and short style.
+    Return JSON only, with no extra text.
+  expected_output: >
+    A JSON object with two keys:
+    "answer" (string) and "sources" (list of the entry ids you actually used).
+  agent: archive_assistant

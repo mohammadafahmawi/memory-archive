@@ -1,0 +1,131 @@
+.fz {
+  overflow: hidden;
+  background: radial-gradient(ellipse at 70% 0%, #2a2362 0%, #14153a 45%, #0a0c20 100%);
+}
+
+.fz-base {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fz-cert {
+  width: min(640px, 90vw);
+  transform: rotate(-1.2deg);
+}
+
+.fz-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: clamp(10px, 2.4vh, 20px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.fz-scan {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0, rgba(0, 0, 0, 0.22) 1px, transparent 1px, transparent 3px);
+}
+
+.fz-spin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.25);
+  border-top-color: #fff;
+}
+
+.fz-dialog {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(420px, 88vw);
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f1f1f3;
+  color: #222;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+}
+.fz-dialog-head { padding: 8px 14px; background: #e0e1e6; font-weight: 700; font-size: 0.9rem; }
+.fz-dialog-body { padding: 20px 22px; font-size: 1.25rem; line-height: 1.7; }
+.fz-dialog-body small { display: block; font-size: 0.9rem; color: #666; }
+.fz-dialog-btns { display: flex; gap: 10px; padding: 0 22px 18px; }
+.fz-dialog-btns span {
+  padding: 6px 16px;
+  border-radius: 5px;
+  border: 1px solid #bbb;
+  background: #e5e6ea;
+  font-size: 0.9rem;
+}
+.fz-dialog-btns .danger { background: #e5484d; border-color: #e5484d; color: #fff; }
+
+.fz-red {
+  position: absolute;
+  inset: 0;
+  padding: clamp(16px, 4vw, 34px);
+  direction: ltr;
+  text-align: left;
+  background: #2a0508;
+  color: #ff6b6b;
+  font-family: Consolas, "Courier New", monospace;
+  overflow: hidden;
+}
+.fz-red-title { margin-bottom: 10px; font-size: clamp(1.2rem, 4vw, 1.7rem); font-weight: 700; color: #ff3b3b; }
+.fz-red-log {
+  margin: 0;
+  height: 48vh;
+  overflow: hidden;
+  font: inherit;
+  font-size: clamp(0.75rem, 2.4vw, 1.05rem);
+  line-height: 1.7;
+  color: #ff8a8a;
+}
+.fz-red-bar {
+  position: absolute;
+  left: clamp(16px, 4vw, 34px);
+  right: clamp(16px, 4vw, 34px);
+  bottom: clamp(56px, 10vh, 80px);
+  height: 12px;
+  border: 1px solid #ff3b3b;
+}
+.fz-red-bar div { height: 100%; background: #ff3b3b; }
+.fz-red-count {
+  position: absolute;
+  left: clamp(16px, 4vw, 34px);
+  bottom: clamp(18px, 4vh, 30px);
+  font-size: clamp(0.9rem, 3vw, 1.3rem);
+  color: #ffb0b0;
+}
+
+.fz-black { position: absolute; inset: 0; background: #000; pointer-events: none; }
+
+.fz-ok {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  background: radial-gradient(ellipse at 50% 50%, #33285f, #0a0c20 75%);
+  pointer-events: none;
+}
+.fz-ok h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 4rem);
+  background: linear-gradient(90deg, #fff, #cfc8ff 50%, #ffd9a8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.fz-ok-count { margin-top: 14px; font-size: clamp(1.8rem, 6vw, 3rem); font-weight: 700; color: #ffd9a8; }
+.fz-ok p { margin: 8px 0 0; font-size: clamp(1rem, 3vw, 1.3rem); color: #cfc8ff; }

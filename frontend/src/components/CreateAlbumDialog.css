@@ -1,0 +1,67 @@
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(6, 7, 20, 0.8);
+}
+
+.dialog-box {
+  width: 100%;
+  max-width: 460px;
+  padding: 22px;
+  border-radius: 18px;
+  border: 1px solid var(--glass-border);
+  background: #12143a;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.dialog-box h3 {
+  margin: 0 0 16px;
+  font-size: 1.3rem;
+}
+
+.dialog-label {
+  display: block;
+  margin: 12px 0 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.dialog-field {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.dialog-field:focus {
+  outline: 2px solid var(--accent);
+  border-color: transparent;
+}
+
+textarea.dialog-field {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.dialog-error {
+  margin: 12px 0 0;
+  color: #ff9aa8;
+  font-size: 0.9rem;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}

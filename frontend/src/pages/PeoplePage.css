@@ -1,0 +1,69 @@
+.people-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.people-head h2 {
+  margin: 0;
+}
+
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 16px;
+}
+
+.people-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 22px 12px 18px;
+  border-radius: 20px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text);
+  text-decoration: none;
+  text-align: center;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.people-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.people-card .person-avatar {
+  box-shadow: 0 0 0 4px rgba(10, 12, 32, 0.9), 0 0 0 6px var(--accent);
+}
+
+.people-card-name {
+  max-width: 100%;
+  margin-top: 6px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.people-card-nick {
+  padding: 2px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 217, 168, 0.6);
+  color: #ffd9a8;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767px) {
+  .people-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .people-card {
+    padding: 18px 8px 14px;
+  }
+}

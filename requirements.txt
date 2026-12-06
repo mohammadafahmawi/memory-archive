@@ -1,0 +1,12 @@
+Django==6.1.3
+djangorestframework==3.18.3
+psycopg2-binary==2.9.13
+python-decouple==3.8
+pillow==13.0.0
+pillow_heif==1.9.0
+openai==2.54.0
+crewai==1.15.44
+crewai-cli==1.15.44
+crewai-core==1.15.44
+crewai-files==1.15.44
+crewai-tools==1.15.44

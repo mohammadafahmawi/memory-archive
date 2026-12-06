@@ -1,0 +1,121 @@
+.cd {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 70% 0%, #2a2362 0%, #14153a 45%, #0a0c20 100%);
+  color: #eceaff;
+  opacity: 1;
+  transition: opacity 0.7s ease;
+}
+.cd.leaving { opacity: 0; }
+
+.cd-main {
+  width: min(680px, 90vw);
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+.cd-main.hide { opacity: 0; }
+
+.cd-brand { font-size: clamp(0.85rem, 2.4vw, 1.2rem); color: #9d97d6; letter-spacing: 1px; }
+.cd-title {
+  margin: 8px 0 clamp(16px, 5vh, 36px);
+  font-size: clamp(1.5rem, 5.2vw, 2.8rem);
+  line-height: 1.4;
+  background: linear-gradient(90deg, #fff, #cfc8ff 50%, #ffd9a8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.cd-pct {
+  direction: ltr;
+  font-size: clamp(3rem, 12vw, 5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.cd-track {
+  direction: rtl;
+  height: clamp(14px, 2.4vw, 22px);
+  border-radius: 999px;
+  background: rgba(155, 140, 255, 0.16);
+  border: 1px solid rgba(155, 140, 255, 0.45);
+  overflow: hidden;
+}
+.cd-fill {
+  position: relative;
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  background: linear-gradient(270deg, #7b6bff, #9b8cff 60%, #ffd9a8);
+  box-shadow: 0 0 18px rgba(155, 140, 255, 0.8);
+}
+.cd-shine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+}
+
+.cd-msg {
+  min-height: 3.6em;
+  margin: clamp(14px, 4vh, 28px) 0 0;
+  font-size: clamp(1rem, 3.4vw, 1.6rem);
+  line-height: 1.6;
+  color: #e7e3da;
+  animation: cd-msg-in 0.3s ease both;
+}
+@keyframes cd-msg-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cd-stats {
+  display: flex;
+  justify-content: center;
+  gap: clamp(14px, 5vw, 44px);
+  margin-top: clamp(14px, 4vh, 30px);
+  color: #cfc8ff;
+  font-size: clamp(0.7rem, 2.2vw, 1rem);
+}
+.cd-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.cd-stat strong {
+  font-size: clamp(1.1rem, 4vw, 1.9rem);
+  color: #ffd9a8;
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at 50% 50%, #fff, rgba(255, 217, 168, 0.6) 35%, transparent 70%);
+}
+.cd-burst { position: absolute; left: 50%; top: 50%; pointer-events: none; }
+.cd-burst i { position: absolute; left: 0; top: 0; border-radius: 50%; opacity: 0; }
+
+.cd-done {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(3.5rem, 16vw, 7rem);
+  font-weight: 700;
+  color: #fff;
+  opacity: 0;
+  transform: scale(0.7);
+  pointer-events: none;
+}
+.cd-done.show { animation: cd-done-in 0.5s ease 0.1s both; }
+@keyframes cd-done-in {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
