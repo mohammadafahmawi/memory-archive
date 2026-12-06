@@ -55,6 +55,14 @@ npm run dev
 npm run build
 npm run preview
 ```
+## Customizing the intro
+
+The intro show is optional and works out of the box without any media files. To personalize it, add your own files (they are git-ignored, so they stay private):
+
+- `frontend/public/group.jpg`: your group photo for the shattering-photo scene (a gradient is used if missing).
+- `frontend/public/intro/weather.mp3`, `certs.mp3`, `sad.mp3`, `warm.mp3`: the soundtrack of each scene (the intro is silent if missing). Use music you have the rights to.
+- Names, jokes and numbers live in `frontend/src/pages/intro/ComedySegment.jsx`, `SadSegment.jsx`, `FreezeSegment.jsx` and `frontend/src/pages/CountdownPage.jsx`.
+- Add `?intro=1` to the URL to replay the intro, or `?countdown` to replay the countdown.
 
 ## AI
 
